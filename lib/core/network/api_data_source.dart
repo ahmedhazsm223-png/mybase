@@ -38,7 +38,7 @@ abstract final class ApiConfig {
 
 /// The base of every endpoint. For the EASY one-line way, use [Endpoint]
 /// (core/network/endpoint.dart). Extend this class directly only if you
-/// want one class per endpoint (TechLab style).
+/// want one class per endpoint.
 ///
 /// One class per endpoint. Write what the endpoint is; the base class does
 /// the rest: params → query / body / path, the token, parsing, wrapped
